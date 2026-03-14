@@ -1,70 +1,115 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 👋 Hi, I'm Sakshi
 
-## Available Scripts
+Infomation Science and Engineering student
 
-In the project directory, you can run:
+![](https://komarev.com/ghpvc/?username=Sakshi-G-codes&label=Profile%20views&color=grey&style=flat)
 
-### `npm start`
+</div>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧠 About Me
 
-### `npm test`
+I'm an Information Science & Engineering student who enjoys building **scalable web applications and practical software systems**.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+I focus on creating projects that combine **clean architecture, usability, and real-world problem solving**, rather than only demo-style applications.
 
-### `npm run build`
+I enjoy working at the intersection of:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- full-stack web development  
+- backend system design  
+- scalable application architecture  
+- practical AI integrations  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Most of my projects are built to answer questions like:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+> How can technology simplify real-world workflows and improve user experience?
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠 Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Languages
+`Java` • `JavaScript`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Frontend
+`React` • `HTML` • `CSS`
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend
+`Node.js` • `Express.js`
 
-## Learn More
+### Database
+`MongoDB` • `MySQL`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Tools
+`Git` • `Postman` • `JWT` • `bcrypt`
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🚀 Highlight Projects
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 🏥 VitalNest  
+**MERN | Healthcare Platform**
 
-### Analyzing the Bundle Size
+A full-stack healthcare management system connecting hospitals, suppliers, NGOs, and medical representatives.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**Key Features**
 
-### Making a Progressive Web App
+- Multi-stakeholder healthcare ecosystem  
+- Secure backend APIs  
+- Scalable MERN architecture  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+👉 Repo: https://github.com/Sakshi-G-codes
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### 🤖 Smart Email Assistant  
+**AI Automation | Full Stack**
 
-### Deployment
+AI-powered email automation system that generates context-aware replies and manages emails through a dashboard.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Key Features**
 
-### `npm run build` fails to minify
+- AI-generated smart email replies  
+- Email dashboard management  
+- Secure authentication system  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+👉 Repo: https://github.com/Sakshi-G-codes
+
+---
+
+### 📚 EduHabit  
+**Full Stack | Productivity App**
+
+A student productivity platform for tracking goals, daily study sessions, streaks, and progress.
+
+**Key Features**
+
+- Goal tracking system  
+- Daily check-ins and streaks  
+- Progress monitoring  
+
+👉 Repo: https://github.com/Sakshi-G-codes
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced MERN stack architecture  
+- Data Structures & Algorithms  
+- Scalable backend system design  
+- AI-integrated web applications  
+
+---
+
+## 🌐 Connect
+
+GitHub: https://github.com/Sakshi-G-codes  
+LinkedIn: https://linkedin.com/in/sakshi-g-ise  
+Email: sakshi31692@gmail.com  
+
+---
+
+> “Building systems that are simple, scalable, and useful.”
